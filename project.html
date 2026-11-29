@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Project Progress | Hyeongseo Jang</title>
-<meta name="description" content="A live route map of my data center interconnection study: where it stands, what I decided at each step and why.">
+<meta name="description" content="My data center siting study: which metro 154 kV substations could take one data center unit under N-1, and what they have in common.">
 <meta property="og:title" content="Project Progress | Hyeongseo Jang">
-<meta property="og:description" content="A live route map of my data center interconnection study: where it stands, what I decided at each step and why.">
+<meta property="og:description" content="My data center siting study: which metro 154 kV substations could take one data center unit under N-1, and what they have in common.">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2310202F'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%239FC0DE' stroke-width='2.5'/%3E%3Cpath d='M10.5 16c1.8-4.5 3.7-4.5 5.5 0s3.7 4.5 5.5 0' fill='none' stroke='%239FC0DE' stroke-width='2.2'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -38,76 +38,57 @@
   </section>
 
   <button type="button" class="pj-title" data-pj="power" aria-expanded="false" aria-controls="panel-power">
-    <span class="pj-title-meta">Independent study · 2026 to present</span>
+    <span class="pj-title-meta">Independent study</span>
     <span class="pj-title-main">Where Should a Data Center Connect?</span>
-    <span class="pj-title-sub">A modular design study of connection and expansion limits, with Korean public data</span>
+    <span class="pj-title-sub">A siting-criterion study for metro 154 kV substations, with Korean public data</span>
     <span class="pj-title-st">In progress</span>
     <span class="pj-title-ic" aria-hidden="true"></span>
   </button>
   <div class="pj-panel" id="panel-power" data-pj="power" hidden>
     <div class="t50 pw">
     <section class="pagehead t50-head pw-sec" id="pw-overview">
-      <p class="lede">How do <span class="hl">module size</span> and <span class="hl">connection structure</span> change N-1 security, losses and <span class="hl">how many data center modules</span> a 154 kV network can take? Case A: a new-town campus. Case B: an existing Seoul/Gyeonggi area.</p>
-      <p class="pw-status"><b>Status:</b> data and design locked, calculations next. The figures below are built from public data; the main result figure is still a placeholder.</p>
+      <p class="lede">Which <span class="hl">154 kV substations</span> in the Seoul metropolitan area could take <span class="hl">one data center unit</span> while keeping N-1, and what <span class="hl">minimum infrastructure</span> do they have in common?</p>
+      <p class="pw-status"><b>Status:</b> Stage 1. The question is set and the first data figures are done. No calculations or results yet.</p>
+    </section>
+
+    <section class="section pw-sec" id="pw-method">
+      <h2>Method</h2>
+      <div>
+        <figure class="pfig">
+          <svg viewBox="0 0 320 320" role="img" aria-label="Method: Public data, then Candidate substations, then Add one data center unit, then N-1 check, then Compare pass and fail, then Minimum infrastructure" style="display:block;width:100%;max-width:360px;height:auto"><rect x="20" y="8" width="280" height="34" rx="4" fill="none" stroke="currentColor" stroke-width="1.2"/><text x="160" y="30" text-anchor="middle" font-size="14" fill="currentColor">Public data</text><path d="M160 42v14m-4-5l4 5 4-5" fill="none" stroke="currentColor" stroke-width="1.2"/><rect x="20" y="60" width="280" height="34" rx="4" fill="none" stroke="currentColor" stroke-width="1.2"/><text x="160" y="82" text-anchor="middle" font-size="14" fill="currentColor">Candidate substations</text><path d="M160 94v14m-4-5l4 5 4-5" fill="none" stroke="currentColor" stroke-width="1.2"/><rect x="20" y="112" width="280" height="34" rx="4" fill="none" stroke="currentColor" stroke-width="1.2"/><text x="160" y="134" text-anchor="middle" font-size="14" fill="currentColor">Add one data center unit</text><path d="M160 146v14m-4-5l4 5 4-5" fill="none" stroke="currentColor" stroke-width="1.2"/><rect x="20" y="164" width="280" height="34" rx="4" fill="none" stroke="currentColor" stroke-width="1.2"/><text x="160" y="186" text-anchor="middle" font-size="14" fill="currentColor">N-1 check</text><path d="M160 198v14m-4-5l4 5 4-5" fill="none" stroke="currentColor" stroke-width="1.2"/><rect x="20" y="216" width="280" height="34" rx="4" fill="none" stroke="currentColor" stroke-width="1.2"/><text x="160" y="238" text-anchor="middle" font-size="14" fill="currentColor">Compare pass and fail</text><path d="M160 250v14m-4-5l4 5 4-5" fill="none" stroke="currentColor" stroke-width="1.2"/><rect x="20" y="268" width="280" height="34" rx="4" fill="none" stroke="currentColor" stroke-width="1.2"/><text x="160" y="290" text-anchor="middle" font-size="14" fill="currentColor">Minimum infrastructure</text></svg>
+          <figcaption><b>Figure 1.</b> Planned method.<span>The goal is a short checklist for early site screening. Adding a battery (BESS) is a later extension: how much does it relax the criterion?</span></figcaption>
+        </figure>
+      </div>
     </section>
 
     <section class="section pw-sec" id="pw-figures">
+      <h2>Data</h2>
+      <div>
+        <figure class="pfig">
+          <a href="card-kepco-hourly.png" target="_blank" rel="noopener"><img src="card-kepco-hourly.png" alt="Data card of KEPCO hourly electricity use: use by regional office, month by hour heatmap and daily peaks for the Seoul metro area"></a>
+          <figcaption><b>Figure 2. When does the Seoul metro area use the most electricity?</b><span>Highest on summer afternoons. Unit assumed to be MWh. The number of customers counted rises over 2022&ndash;2024, so the yearly rise is not read as load growth. Source: KEPCO open data.</span></figcaption>
+        </figure>
+        <figure class="pfig">
+          <a href="card-kma-temp.png" target="_blank" rel="noopener"><img src="card-kma-temp.png" alt="Data card of Seoul and Suwon hourly temperature and its relation to metro electricity use"></a>
+          <figcaption><b>Figure 3. Does electricity use follow temperature?</b><span>Use rises on both cold and hot hours, more steeply on the hot side. Source: KMA hourly observations and KEPCO open data.</span></figcaption>
+        </figure>
+        <figure class="pfig">
+          <a href="card-gosi-lines.png" target="_blank" rel="noopener"><img src="card-gosi-lines.png" alt="Data card of transmission line projects in government notices: line lengths and conductor types"></a>
+          <figcaption><b>Figure 4. What do government notices say about 154 and 345 kV lines?</b><span>138 projects from five Ministry notices, extracted by text pattern. A sample of projects, not the full network.</span></figcaption>
+        </figure>
+        <p class="fig-note">Figures plotted in Python from public data, with AI assistance (Claude). Select a figure to enlarge it.</p>
+      </div>
+    </section>
+
+    <section class="section pw-sec" id="pw-results">
       <h2>Results</h2>
       <div>
-        <figure class="pfig">
-          <div id="pwTopo"></div>
-          <figcaption><b>Figure 1.</b> Four connection structures compared.<span>Radial with single supply is the baseline: one line outage cuts the campus off.</span></figcaption>
-        </figure>
-        <figure class="pfig">
-          <img src="load-heatmap-metro.png" alt="Heatmap of hourly electricity use in the Seoul metropolitan area from 2022 to 2024, brightest on summer afternoons and winter evenings" width="1760" height="576">
-          <figcaption><b>Figure 2.</b> Existing load the campus would sit on: hourly use, Seoul metropolitan area, 2022&ndash;2024.<span>394,560 hourly rows from KEPCO open data; the API and the CSV matched row for row. Peaks on summer afternoons and winter evenings.</span></figcaption>
-        </figure>
-        <figure class="pfig">
-          <img src="line-length-154kv.png" alt="Histogram of 29 154 kV line lengths in the Seoul metropolitan area from Ministry notices" width="1280" height="576">
-          <figcaption><b>Figure 3.</b> 154 kV line lengths from government notices (n = 29).<span>Existing substation-to-substation lines (n = 17) have quartiles 4.3, 9.4 and 13.5 km, so the model uses <b>4, 9 and 14 km</b>. New branch lines run 0.6 to 1.9 km, so the base is 1.5 km.</span></figcaption>
-        </figure>
-        <figure class="pfig">
-          <div class="ph"><img src="example-expansion-map.png" alt="Example placeholder: expansion map of module size against modules added, colored by remaining N-1 margin (synthetic data)" width="1280" height="576"></div>
-          <figcaption><b>Figure 4.</b> Planned main result: how many modules fit before N-1 fails.<span class="ph-cap">Example of the figure planned here (synthetic data, not a result). Replaced after the runs.</span></figcaption>
-        </figure>
-        <p class="fig-note">Figures 2 and 3 plotted by me in Python from public data.</p>
-      </div>
-    </section>
-
-    <section class="section pw-sec" id="pw-inputs">
-      <h2>Key inputs</h2>
-      <div>
-        <div class="scroll"><table class="num">
-          <thead><tr><th>Item</th><th>Value</th><th>Source</th><th>Status</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">Hourly load</th><td>394,560 rows, 2022&ndash;2024</td><td>KEPCO open data</td><td><span class="v">Set</span></td></tr>
-            <tr><th scope="row">Temperature</th><td>Seoul, Suwon hourly</td><td>KMA</td><td><span class="v">Set</span></td></tr>
-            <tr><th scope="row">Line lengths</th><td>4 / 9 / 14 km; branch 1.5 km</td><td>Ministry notices</td><td><span class="v">Set</span></td></tr>
-            <tr><th scope="row">Conductor</th><td>R &asymp; 0.035, X &asymp; 0.338 &Omega;/km</td><td>ACSR 410 mm&sup2; twin, maker specs</td><td><span class="v">Set</span></td></tr>
-            <tr><th scope="row">Overload limits</th><td>100 / 120 / 150 / 200%</td><td>IEEE C57.91 via PJM guide</td><td><span class="v">Set</span></td></tr>
-            <tr><th scope="row">Existing substation load</th><td>70 / 85 / 95% of rating</td><td>Scenario (no public data)</td><td><span class="v na">Assumed</span></td></tr>
-            <tr><th scope="row">Cases</th><td>~390 (Case B), 219 (Case A)</td><td>Pre-registered</td><td><span class="v">Set</span></td></tr>
-            <tr><th scope="row">N-1 results</th><td>Tier 1 and Tier 2</td><td>pandapower runs</td><td><span class="v na">Not yet</span></td></tr>
-          </tbody>
-        </table></div>
-      </div>
-    </section>
-
-    <section class="section pw-sec" id="pw-predictions">
-      <h2>My predictions</h2>
-      <div>
-        <ol class="pw-preds">
-          <li><span class="hl">Radial</span> breaks first.</li>
-          <li>Moving the tap point does <span class="hl">not</span> change the ranking.</li>
-          <li>Ring with single supply does not overtake radial with dual supply as modules grow.</li>
-          <li>T-tap has a clear effect.</li>
-        </ol>
-        <p class="note">Written before any calculation; each is scored right, partly right or wrong after the runs.</p>
+        <p>Not yet. The first result will be a substation-by-unit-size map of N-1 margin.</p>
       </div>
     </section>
 
     <details class="pw-log" id="pw-log">
-      <summary><span>Full research log</span><small>Every stage and all 37 decisions: the options, who proposed them, and what I chose</small></summary>
+      <summary><span>Research log</span><small>Stages and decisions: the options, who proposed them, and what I chose</small></summary>
   <div class="trip" id="trip" aria-label="Route overview">
     <div class="trip-label"><span class="trip-k">Reading</span> <span id="tripNow">Overview</span></div>
     <ol class="trip-dots" id="tripDots"></ol>
@@ -117,7 +98,7 @@
     <section class="pj-head">
       <p class="status" id="pjStatus">In progress</p>
       <h2 class="h1-page">Progress</h2>
-      <p class="lede">A route map of the study. Each stop shows what I did, which options were on the table, and what I chose and why. Options were often drafted by an AI assistant (Claude); the log records who proposed what, and every choice is mine.</p>
+      <p class="lede">A route map of the study. Options were often drafted by an AI assistant (Claude); the log records who proposed what. An earlier, larger version of this study grew more record than result, so I restarted it small.</p>
 
       <dl class="pj-board" id="pjBoard"></dl>
 
@@ -138,30 +119,15 @@
       <div class="rt-base" aria-hidden="true"></div>
       <div class="rt-done" id="rtDone" aria-hidden="true"></div>
       <div id="stations"></div>
-      <div class="rt-end"><span class="flag" aria-hidden="true"></span><p><strong>Destination</strong> Results and a written summary of the study.</p></div>
+      <div class="rt-end"><span class="flag" aria-hidden="true"></span><p><strong>Destination</strong> A siting checklist and a short written report.</p></div>
     </div>
 
-    <section class="pj-limits" id="prereg-summary">
-      <h2>Pre-registration summary</h2>
-      <p class="lede">Fixed before any calculation. Results are compared against this page, and the criteria are not changed after the results are seen. Changes are added to a change log with the reason, never edited in place.</p>
-      <ul class="plain">
-        <li><strong>Question.</strong> How do module size (20/50/100 MW) and connection structure change N-1 security, utilization balance, losses and the number of modules that fit? Case A (new town) against Case B (existing Seoul/Gyeonggi area).</li>
-        <li><strong>Compared.</strong> Radial or ring inside the campus, single or dual supply. Radial with single supply is the baseline. T-tap variants (trunk load 0/30/60%, tap at 1/4, 1/2, 3/4 of the line) are tested too.</li>
-        <li><strong>Cases.</strong> Up to 390 for Case B and 219 for Case A.</li>
-        <li><strong>Verdict.</strong> Tier 1: each transformer out over 8,760 hours, judged at 100/120/150/200% of rating. Tier 2: transformer or one 154 kV line out at peak, with overload and ±10% voltage checks. N-1 is a gate; designs that pass are reported side by side, with no weights.</li>
-        <li><strong>Three separate questions.</strong> AC convergence, physical limits met, and safety buffer met are reported separately.</li>
-        <li><strong>Drop rule.</strong> If T-tap changes neither the N-1 ranking nor the number of modules that fit, it moves to an appendix as a null result.</li>
-        <li><strong>Check rule.</strong> Hand calculation, NumPy DC and pandapower agree within 5% on the small test network, or I explain the gap.</li>
-        <li><strong>My predictions.</strong> Radial breaks first. Moving the tap point does not change the ranking. Ring with single supply does not overtake radial with dual supply as modules grow. T-tap has a clear effect (my stated chance of "negligible": 0%). Each is scored right, partly right or wrong after the runs.</li>
-      </ul>
-    </section>
-
     <section class="pj-limits">
-      <h2>What this study is not</h2>
+      <h2>Limits</h2>
       <ul class="plain">
-        <li>A comparison within the structures and sizes I test, not a global optimum.</li>
-        <li>A model calibrated with Korean public data, not an analysis of the actual Korean grid.</li>
-        <li>Without cost data, "efficient" means efficient in power terms only.</li>
+        <li>A simple model calibrated with public data, not an analysis of the actual KEPCO network.</li>
+        <li>A comparison among the candidates I test, not a global optimum.</li>
+        <li>It can show conditions that look physically feasible on public data. It does not prove that a site is feasible.</li>
       </ul>
     </section>
   </main>
@@ -252,8 +218,8 @@
   </footer>
 </div>
 <div id="tip" role="status" aria-live="polite" hidden></div>
-<script src="project-data.js?v=14"></script>
-<script src="project.js?v=16"></script>
+<script src="project-data.js?v=15"></script>
+<script src="project.js?v=17"></script>
 <script src="site.js"></script>
 </body>
 </html>

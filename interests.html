@@ -39,11 +39,10 @@
     <section class="section" id="planning">
       <h2>Power System Planning</h2>
       <div>
-        <figure class="ifig ifig-real ifig-wide"><div class="ph ph-640"><img src="example-expansion-map.png" alt="Example placeholder: expansion map of module size against modules added, colored by remaining N-1 margin (synthetic data)" width="1280" height="576"></div><figcaption class="ph-cap">Example of the figure planned here (synthetic data). Replaced by my results.</figcaption></figure>
-        <p class="iv-line">Where can a <span class="hl">large new load</span> connect, and how many can the grid <span class="hl">take</span> before N-1 fails?</p>
-        <p class="iv-keys">Large-load interconnection · N-1 security (NERC TPL-001) · Expansion limits</p>
-        <p class="note">So far: an IEEE 24-bus pilot and a modular study with Korean public data, in progress. <a href="project.html#power">See the project</a>.</p>
-        <div class="iv-sub"><img src="line-length-154kv.png" alt="Histogram of 29 154 kV line lengths in the Seoul metropolitan area from Ministry notices, most between 2 and 14 km" width="1280" height="576"><p>From my project data: 29 154 kV lines in government notices set the <strong>4, 9 and 14 km</strong> line lengths in my model.</p></div>
+        <p class="iv-line">Where can a <span class="hl">large new load</span> connect while keeping N-1, and what <span class="hl">infrastructure</span> does that take?</p>
+        <p class="iv-keys">Large-load interconnection · N-1 security (NERC TPL-001) · Siting criteria</p>
+        <p class="note">So far: a siting study with Korean public data, in progress. <a href="project.html#power">See the project</a>.</p>
+        <div class="iv-sub"><img src="card-gosi-lines.png" alt="Data card of transmission line projects in government notices"><p>From my project data: line lengths and conductor types in 138 transmission projects from government notices.</p></div>
       </div>
     </section>
 
@@ -53,7 +52,7 @@
         <figure class="ifig ifig-real ifig-wide"><img src="load-heatmap-metro.png" alt="Heatmap of hourly electricity use in the Seoul metropolitan area from 2022 to 2024, brightest on summer afternoons and winter evenings" width="1760" height="576"><figcaption>From my project data: hourly electricity use, Seoul metropolitan area (five KEPCO divisions), 2022&ndash;2024, KEPCO open data. A one-hour drop on 2 Oct 2022 is shown as reported.</figcaption></figure>
         <p class="iv-line">Every planning answer rests on <span class="hl">power flow</span>, and the load it starts from peaks on <span class="hl">summer afternoons</span> and <span class="hl">winter evenings</span>.</p>
         <p class="iv-keys">AC power flow · Optimal power flow · Hourly load data</p>
-        <p class="note">So far: pandapower in my study, with KEPCO hourly load data for 2022 to 2024. <a href="project.html#power">See the project</a>.</p>
+        <p class="note">So far: KEPCO hourly load data for 2022 to 2024, explored in my study. <a href="project.html#power">See the project</a>.</p>
       </div>
     </section>
 

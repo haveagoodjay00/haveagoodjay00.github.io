@@ -86,7 +86,7 @@
   document.getElementById('pjStatus').textContent = 'In progress';
   document.getElementById('pjBoard').innerHTML =
     '<div class="here"><dt>You are here</dt><dd>' + esc(now ? now.title : '') + '<small>' + esc(now ? now.sub : '') + '</small></dd></div>' +
-    '<div><dt>Stops done</dt><dd><span class="big">' + doneN + '/' + P.stations.length + '</span>Design locked</dd></div>' +
+    '<div><dt>Stops done</dt><dd><span class="big">' + doneN + '/' + P.stations.length + '</span>Study stages</dd></div>' +
     '<div><dt>Decisions logged</dt><dd><span class="big">' + decN + '</span><small>Options, who proposed them, and why</small></dd></div>' +
     '<div><dt>Next stop</dt><dd>' + esc(nextSt ? nextSt.title : '') + '<small>' + esc(nextSt ? nextSt.when : '') + '. No results yet.</small></dd></div>';
 
