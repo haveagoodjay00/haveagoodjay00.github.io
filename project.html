@@ -76,7 +76,7 @@
           <a href="card-gosi-lines.png" target="_blank" rel="noopener"><img src="card-gosi-lines.png" alt="Data card of transmission line projects in government notices: line lengths and conductor types"></a>
           <figcaption><b>Figure 4. What do government notices say about 154 and 345 kV lines?</b><span>138 projects from five Ministry notices, extracted by text pattern. A sample of projects, not the full network.</span></figcaption>
         </figure>
-        <p class="fig-note">Figures plotted in Python from public data, with AI assistance (Claude). Select a figure to enlarge it.</p>
+        <p class="fig-note">Figures plotted in Python from public data. Select a figure to enlarge it.</p>
       </div>
     </section>
 
@@ -87,51 +87,16 @@
       </div>
     </section>
 
-    <details class="pw-log" id="pw-log">
-      <summary><span>Research log</span><small>Stages and decisions: the options, who proposed them, and what I chose</small></summary>
-  <div class="trip" id="trip" aria-label="Route overview">
-    <div class="trip-label"><span class="trip-k">Reading</span> <span id="tripNow">Overview</span></div>
-    <ol class="trip-dots" id="tripDots"></ol>
-  </div>
-
-  <main>
-    <section class="pj-head">
-      <p class="status" id="pjStatus">In progress</p>
-      <h2 class="h1-page">Progress</h2>
-      <p class="lede">A route map of the study. Options were often drafted by an AI assistant (Claude); the log records who proposed what. An earlier, larger version of this study grew more record than result, so I restarted it small.</p>
-
-      <dl class="pj-board" id="pjBoard"></dl>
-
-      <ul class="pj-legend" aria-label="Legend">
-        <li><span class="lg-st done"></span>Done</li>
-        <li><span class="lg-st now"></span>You are here</li>
-        <li><span class="lg-st next"></span>Ahead</li>
-        <li class="sep"></li>
-        <li><span class="tg mine">My idea</span></li>
-        <li><span class="tg override">Against the recommendation</span></li>
-        <li><span class="tg choice">My choice</span></li>
-        <li><span class="tg accepted">Took the recommendation</span></li>
-      </ul>
-      <p class="pj-tools"><button type="button" id="openAll">Open all details</button> <button type="button" id="closeAll">Close all</button> <a href="#st-now" class="jump-now">Jump to where I am now</a></p>
-    </section>
-
-    <div class="route" id="route">
-      <div class="rt-base" aria-hidden="true"></div>
-      <div class="rt-done" id="rtDone" aria-hidden="true"></div>
-      <div id="stations"></div>
-      <div class="rt-end"><span class="flag" aria-hidden="true"></span><p><strong>Destination</strong> A siting checklist and a short written report.</p></div>
-    </div>
-
-    <section class="pj-limits">
+    <section class="section pw-sec" id="pw-limits">
       <h2>Limits</h2>
+      <div>
       <ul class="plain">
         <li>A simple model calibrated with public data, not an analysis of the actual KEPCO network.</li>
         <li>A comparison among the candidates I test, not a global optimum.</li>
         <li>It can show conditions that look physically feasible on public data. It does not prove that a site is feasible.</li>
       </ul>
+      </div>
     </section>
-  </main>
-    </details>
     </div>
 
   </div>
@@ -222,7 +187,7 @@
             <tr><th scope="row">Bank command</th><td>|&phi;<sub>cmd</sub>| &le; 30&deg;</td><td>27.1&deg;</td><td><span class="v">Met</span></td></tr>
           </tbody>
         </table></div>
-        <p class="note">The design and analysis are my own work, run in MATLAB. Claude was used for calculation support, cross-checking and drafting. The plant model comes from the course lecture materials.</p>
+        <p class="note">Run in MATLAB. The plant model comes from the course lecture materials.</p>
       </div>
     </section>
     </div>
@@ -241,8 +206,7 @@
   </footer>
 </div>
 <div id="tip" role="status" aria-live="polite" hidden></div>
-<script src="project-data.js?v=15"></script>
-<script src="project.js?v=17"></script>
+<script src="project.js?v=18"></script>
 <script src="site.js"></script>
 </body>
 </html>
